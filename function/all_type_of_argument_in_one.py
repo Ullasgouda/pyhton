@@ -20,3 +20,15 @@ pu = float(input("what is your PU percentage : "))
 sslc = float(input("what is your sslc percentage :"))
 degre = float(input("what is your CGP: "))
 resum(name, degree, *skilles, PUC=pu, ss=sslc, deg=degre, pass_out=passingyear)
+
+
+# def dddd(std):
+#     for k, v in std.items():
+#         print(k, "--->", v)
+
+
+# pu = float(input("what is your PU percentage : "))
+# sslc = float(input("what is your sslc percentage :"))
+# degre = float(input("what is your CGP: "))
+# dd = {"PUC": pu, "ss": sslc, "deg": degre}
+# dddd(dd)
