@@ -1,0 +1,36 @@
+### **Normal Function vs Lambda Function**
+
+
+
+| Normal Function                                 | Lambda Function                              |
+| ----------------------------------------------- | -------------------------------------------- |
+| Defined using `def`.                            | Defined using `lambda`.                      |
+| Can contain multiple statements.                | Contains one expression.                     |
+| Usually has a name.                             | Anonymous by default.                        |
+| Can contain loops and conditions as statements. | Cannot contain normal statement blocks.      |
+| Supports `return` statement.                    | Expression result is returned automatically. |
+
+
+
+
+### **Difference Between map(), filter(), and reduce()**
+
+
+
+
+| Feature     | map()                  | filter()               | reduce()                   |
+| ----------- | ---------------------- | ---------------------- | -------------------------- |
+| **Purpose** | Transform elements.    | Select elements.       | Combine elements.          |
+| **Input**   | Function and iterable. | Function and iterable. | Function and iterable.     |
+| **Output**  | Map iterator.          | Filter iterator.       | Single accumulated result. |
+| **Example** | Square numbers.        | Find even numbers.     | Sum numbers.               |
+"""1.You have a list of daily temperatures in Celsius [22, 28, 35, 19].
+Convert all of them to Fahrenheit using the formula (C * 9/5) + 32.
+2. Clean up a list of messy user inputs ["  rahul ", "PRIYA", "  Ankit_99 "] by stripping extra spaces and converting them to lowercase.
+3. Given a list of email subjects ["Meeting at 5", "WIN FREE CASH", "Project Update", "URGENT: CLAIM PRIZE"],
+filter out any subject written entirely in uppercase.
+4. From a list of inventory dictionaries [{"item": "Pen", "stock": 12}, {"item": "Book", "stock": 0}, {"item": "Bag", "stock": 5}],
+keep only items where stock > 0.
+5. Given [2, 3, 4, 5], multiply all numbers together to get a single product."""
+
+numbers = [1, 2, 3, 4, 5, 6]
