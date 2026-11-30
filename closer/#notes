@@ -1,0 +1,15 @@
+# closer is an a iner function that will remen = mbers the veriabel of its  outer function even when the otr function is no longer  active
+
+# a closer reqires 3 things 1.a nesterd function  inside iner function
+# 2 . the inner functioo must acess the vareabe from the outer function
+# 3. the outer function must return the iner function
+# def outer():
+#     message = "Hello python"
+
+#     def inner():
+#         print(message)
+
+#     return inner
+
+# res = outer()
+# res()
