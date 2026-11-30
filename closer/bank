@@ -25,7 +25,7 @@ def bank_account(inti_bal):
 
 deposit, withdraw, Check_Bal = bank_account(10000)
 Check_Bal()
-deposit(5000)
+deposit(10000)
 Check_Bal()
 withdraw(4000)
 Check_Bal()
