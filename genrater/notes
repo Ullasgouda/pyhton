@@ -1,0 +1,21 @@
+1.  genrater is the specal type of function that retuirn values one at a time
+    insted of returning all value at once 
+RETURN
+
+1. Used in normal functions.
+2. Returns a value and terminates the function.
+3. Cannot resume execution from the previous position.
+4. Generally returns a single result.
+5. Does not create a generator object.
+6. Executes the function when it is called.
+7. Can return a complete collection of values at once.
+
+YIELD
+
+1. Used in generator functions.
+2. Produces a value and pauses the execution.
+3. Resumes execution from the previous position.
+4. Can generate multiple values one by one.
+5. Creates a generator object when the function is called.
+6. Executes when values are requested from the generator.
+7. Generates values one at a time, which can save memory.
