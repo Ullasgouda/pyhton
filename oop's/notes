@@ -1,0 +1,142 @@
+OOP'S
+1.properties
+2.methods
+3.reusable
+procedural programmin
+-->Focuse mainly on functiin /procedurs
+-->data and function may be separate
+-->suitable for small programs
+-->program often follow sequence of operations
+-->reuse mainly through functions
+-->data protection is not central concept
+oop's
+-->Focuses on objects
+-->data and behavior are bundled together
+-->usefull for larger /complex systems
+-->program model entities and there interaction
+-->reuse mainly through inheritance ,class, polymorphism ,etc,,
+-->encapsulation provides controlled access
+
+dodge chalenger
+Property
+-- Brand Dodge
+-- Model Challenger
+-- Colour Red
+-- Engine 3.6L V6 petrol
+-- Horsepower 300 hp
+-- Transmission 8-speed automatic
+-- Doors 2
+-- Seats 4
+behavior
+-- supercharging
+-- Launch Control
+-- Sport Mode
+-- Track Mode
+-- Exhaust Control
+-- Traction Control
+-- Paddle Shifting
+-- Line Lock
+-- Performance Display
+-- Engine Start
+syntax
+-- class class_name:
+def __init__(self, property1, property2, ...):
+self.property1 = property1
+self.property2 = property2
+...
+
+def method1(self):# instance method
+# block of code for method1
+
+def method2(self):
+# block of code for method2
+name=class_name(property1_value, property2_value, ...)
+name.method1()
+name.method2()
+name.
+
+example:
+-- class DodgeChallenger:
+def __init__(self, brand, model, color, engine, horsepower, transmission, doors, seats):
+self.brand = brand
+self.model = model
+self.color = color
+self.engine = engine
+self.horsepower = horsepower
+self.transmission = transmission
+self.doors = doors
+self.seats = seats
+
+def supercharging(self):
+print("Supercharging activated!")
+
+def launch_control(self):
+print("Launch Control engaged!")
+
+def sport_mode(self):
+print("Sport Mode enabled!")
+
+def track_mode(self):
+print("Track Mode activated!")
+
+def exhaust_control(self):
+print("Exhaust Control adjusted!")
+
+def traction_control(self):
+print("Traction Control on!")
+
+def paddle_shifting(self):
+print("Paddle Shifting in use!")
+
+def line_lock(self):
+print("Line Lock engaged!")
+
+def performance_display(self):
+print("Performance Display showing stats.")
+
+def engine_start(self):
+print("Engine started!")
+doge = DodgeChallenger("Dodge", "Challenger", "Red", "3.6L V6 petrol", 300, "8-speed automatic", 2, 4)
+doge.engine_start()
+doge.launch_control()
+
+
+---class method---
+@classmethod
+
+
+instance method
+
+
+decoratior-- not reqired 
+fitst parameter--'self'
+belong to --object
+access instance vareable--yes
+access class vareable--yes
+modify instance vareable--yes
+modify class vareable--yes
+calling--object
+
+
+class method
+
+decoratior--@classmethod 
+fitst parameter--'cls'
+belong to --class
+access instance vareable--no,not directly
+access class vareable--yes
+modify instance vareable--no.not directly
+modify class vareable--yes
+calling--class/object
+
+
+static method
+
+decoratior--@staticmethod
+fitst parameter--no automatic parameter
+belong to --class
+access instance vareable--no,not directly
+access class vareable--not automatic
+modify instance vareable--no.not directly
+modify class vareable--not automatic
+calling--class/object
