@@ -90,7 +90,10 @@ class vehical:
 class car(vehical):
     def __init__(self, name):
         super().__init__(name)
-        vehical.countt()
+
+    @classmethod
+    def countt(cls):
+        super().countt()
 
 
 class electric(vehical):
